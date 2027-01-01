@@ -1,0 +1,27 @@
+{
+  "training_dir": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/pid_residual_20270101_214515_586391_transfer_20270101_214533_036923",
+  "dataset_dir": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/dataset/pid_residual_20270101_214515_586391",
+  "split": "test",
+  "checkpoints": {
+    "Original B": {
+      "path": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_B_20261231_122636_329422/best_model.pth",
+      "sha256": "616c41b319a7a45cd9ff080c3482d7981f935e6b561dbb08ed93a6980b1cb550"
+    },
+    "Finetuned B": {
+      "path": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/pid_residual_20270101_214515_586391_transfer_20270101_214533_036923/finetuned/best_model.pth",
+      "sha256": "b5384edad596ff7ebf306ba8f9b48c396571996a2a5a4c5ab9b850f3379a8548"
+    },
+    "Scratch B": {
+      "path": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/pid_residual_20270101_214515_586391_transfer_20270101_214533_036923/scratch/best_model.pth",
+      "sha256": "d85ecda39ee2a420fb4768f40af262a0cb3f46808627d25b88481b30c91e9c3e"
+    }
+  },
+  "samples": 400,
+  "runs": [
+    "pid_run_20270101_140521_169213",
+    "pid_run_20270101_140714_124678",
+    "pid_run_20270101_140936_703559",
+    "pid_run_20270101_141039_329286",
+    "pid_run_20270101_141155_888613"
+  ]
+}

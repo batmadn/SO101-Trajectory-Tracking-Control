@@ -1,0 +1,4 @@
+alpha,n,mean_inference_ms,worst_inference_ms,mean_feedback_interval_ms,worst_feedback_interval_ms,worst_abs_feedback_timing_error_ms,worst_command_latency_ms,late_commands
+0,5,0.3059007776,0.7698709996,50.00108248,50.487835,1.783587,1.094415999,0
+0.75,5,0.29027891,0.4867949992,50.0011006,50.547002,1.727941,1.124516,0
+1,5,0.275935925,0.5449960008,50.00112569,50.542111,1.812578001,1.052365,0

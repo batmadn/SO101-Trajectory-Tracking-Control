@@ -1,0 +1,21 @@
+{
+  "total_runs": 12,
+  "pilot_runs": 3,
+  "formal_runs": 9,
+  "formal_counts": {
+    "0.0": 5,
+    "0.5": 4
+  },
+  "planned_formal_counts": {
+    "0.0": 5,
+    "0.5": 5
+  },
+  "all_rows": 2904,
+  "formal_rows": 2178,
+  "checkpoint_SHA256_verified": true,
+  "all_tracking_metrics_recalculated": true,
+  "all_PID_MLP_commands_recalculated": true,
+  "noncontrolled_initial_pose_consistent": true,
+  "formal_late_commands": 0,
+  "note": "All included runs checked. Missing planned alpha=0.5 run if count=4. Noncontrolled joints logged only initially."
+}

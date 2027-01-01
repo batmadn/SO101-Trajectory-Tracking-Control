@@ -1,0 +1,85 @@
+{
+  "purpose": "fixed-trajectory pipeline validation only; not generalization evidence",
+  "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+  "conditions": "empty_load_pose_A",
+  "joints": [
+    "shoulder_pan.pos",
+    "wrist_roll.pos"
+  ],
+  "sample_period_s": 0.05,
+  "label": "error(k+1) = target(k+1) - actual(k+1)",
+  "features_A": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next"
+  ],
+  "features_B": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "pan_actual_now",
+    "pan_error_now",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next",
+    "roll_actual_now",
+    "roll_error_now"
+  ],
+  "labels": [
+    "pan_error_next",
+    "roll_error_next"
+  ],
+  "standardization": "not applied; fit on train only in train.py",
+  "splits": {
+    "train": {
+      "runs": [
+        "baseline_run_20261230_135556_967922",
+        "baseline_run_20261230_140223_109714",
+        "baseline_run_20261230_140404_701645"
+      ],
+      "samples": 180
+    },
+    "val": {
+      "runs": [
+        "baseline_run_20261230_140526_048086"
+      ],
+      "samples": 60
+    },
+    "test": {
+      "runs": [
+        "baseline_run_20261230_140704_829381"
+      ],
+      "samples": 60
+    }
+  },
+  "sources": [
+    {
+      "run_id": "baseline_run_20261230_135556_967922",
+      "csv": "data/baseline/csv/baseline_run_20261230_135556_967922.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_135556_967922/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140223_109714",
+      "csv": "data/baseline/csv/baseline_run_20261230_140223_109714.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140223_109714/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140404_701645",
+      "csv": "data/baseline/csv/baseline_run_20261230_140404_701645.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140404_701645/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140526_048086",
+      "csv": "data/baseline/csv/baseline_run_20261230_140526_048086.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140526_048086/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140704_829381",
+      "csv": "data/baseline/csv/baseline_run_20261230_140704_829381.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140704_829381/metadata.json"
+    }
+  ]
+}

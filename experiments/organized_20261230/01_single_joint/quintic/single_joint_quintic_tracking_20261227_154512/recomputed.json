@@ -1,0 +1,24 @@
+[
+  {
+    "run_id": "single_joint_quintic_tracking_20261227_154512",
+    "category": "01_single_joint",
+    "formal": false,
+    "task_id": "",
+    "control": "unknown",
+    "joint": "single_unspecified",
+    "scope": "recorded",
+    "samples": 61,
+    "MAE": 0.6533957845433261,
+    "RMSE": 0.7237444867398853,
+    "max_absolute_error": 1.0081918269230812,
+    "mean_dt": 0.050127670199996525,
+    "max_dt": 0.05040260599980684,
+    "first_actual": 16.395604395604394,
+    "first_target": 16.395604395604394,
+    "last_target": 26.395604395604394,
+    "actual_delta": 9.582417582417584,
+    "target_delta": 10.0,
+    "final_absolute_error": 0.4175824175824161,
+    "final_signed_error": 0.4175824175824161
+  }
+]

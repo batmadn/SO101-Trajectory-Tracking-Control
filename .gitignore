@@ -1,0 +1,30 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# ROS2 generated files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Private credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Third-party papers
+thesis/papers/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store

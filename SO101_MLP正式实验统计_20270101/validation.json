@@ -1,0 +1,55 @@
+{
+  "compensation_runs": 20,
+  "exploration_runs": 5,
+  "formal_runs": 15,
+  "shadow_runs": 1,
+  "raw_rows_compensation": 4840,
+  "raw_rows_formal": 3630,
+  "shadow_rows": 242,
+  "shadow_prediction_samples": 80,
+  "formal_commands_late": 0,
+  "all_compensation_commands_late": 0,
+  "shadow_predictions_late": 0,
+  "conditions": "empty_load_pose_A",
+  "task": {
+    "task_id": "two_joint_fixed_25_0_to_30_3_v2_T4",
+    "joints": [
+      "shoulder_pan.pos",
+      "wrist_roll.pos"
+    ],
+    "start": [
+      25.0,
+      0.0
+    ],
+    "goal": [
+      30.0,
+      3.0
+    ],
+    "duration": 4.0,
+    "period": 0.05,
+    "hold": 2.0,
+    "reset_duration": 3.0,
+    "reset_hold": 1.5,
+    "start_tolerance": 0.7,
+    "other_joint_tolerance": 1.0,
+    "gripper_tolerance": 2.0,
+    "command_min": [
+      13.0,
+      -3.0
+    ],
+    "command_max": [
+      33.0,
+      5.0
+    ],
+    "max_compensation": 1.5
+  },
+  "reference_pose": {
+    "shoulder_lift.pos": -97.23076923076923,
+    "elbow_flex.pos": 89.36263736263736,
+    "wrist_flex.pos": 75.38461538461539,
+    "gripper.pos": 2.4574669187145557
+  },
+  "model": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_B_20261231_122636_329422/best_model.pth",
+  "formal_start": "compensation_20270101_121113_008807",
+  "note": "Metadata confirms initial noncontrolled joints; no continuous noncontrolled joint feedback in raw CSV. No checkpoint bytes included."
+}

@@ -1,0 +1,168 @@
+{
+  "purpose": "held-out duration (4 s) evaluation at fixed pose and endpoints",
+  "task_ids": {
+    "3.0": "two_joint_fixed_25_0_to_30_3_v2",
+    "4.0": "two_joint_fixed_25_0_to_30_3_v2_T4",
+    "5.0": "two_joint_fixed_25_0_to_30_3_v2_T5"
+  },
+  "development_durations_s": [
+    3,
+    5
+  ],
+  "held_out_duration_s": [
+    4
+  ],
+  "split_policy": "sort whole runs by run_id; 3s/5s first 4 train, last 1 val; all 4s test",
+  "conditions": "empty_load_pose_A",
+  "joints": [
+    "shoulder_pan.pos",
+    "wrist_roll.pos"
+  ],
+  "sample_period_s": 0.05,
+  "label": "error(k+1) = target(k+1) - actual(k+1)",
+  "features_A": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next"
+  ],
+  "features_B": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "pan_actual_now",
+    "pan_error_now",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next",
+    "roll_actual_now",
+    "roll_error_now"
+  ],
+  "labels": [
+    "pan_error_next",
+    "roll_error_next"
+  ],
+  "standardization": "not applied; fit on train only in train.py",
+  "splits": {
+    "train": {
+      "runs": [
+        "baseline_run_20261230_135556_967922",
+        "baseline_run_20261230_140223_109714",
+        "baseline_run_20261230_140404_701645",
+        "baseline_run_20261230_140526_048086",
+        "baseline_run_20261231_121227_814812",
+        "baseline_run_20261231_121500_348542",
+        "baseline_run_20261231_121557_680905",
+        "baseline_run_20261231_121642_103365"
+      ],
+      "samples": 640,
+      "durations_s": [
+        3.0,
+        5.0
+      ]
+    },
+    "val": {
+      "runs": [
+        "baseline_run_20261230_140704_829381",
+        "baseline_run_20261231_121729_995837"
+      ],
+      "samples": 160,
+      "durations_s": [
+        3.0,
+        5.0
+      ]
+    },
+    "test": {
+      "runs": [
+        "baseline_run_20261231_121203_017372",
+        "baseline_run_20261231_121437_907764",
+        "baseline_run_20261231_121534_387209",
+        "baseline_run_20261231_121705_219939",
+        "baseline_run_20261231_122029_986130"
+      ],
+      "samples": 400,
+      "durations_s": [
+        4.0
+      ]
+    }
+  },
+  "sources": [
+    {
+      "run_id": "baseline_run_20261230_135556_967922",
+      "csv": "data/baseline/csv/baseline_run_20261230_135556_967922.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_135556_967922/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140223_109714",
+      "csv": "data/baseline/csv/baseline_run_20261230_140223_109714.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140223_109714/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140404_701645",
+      "csv": "data/baseline/csv/baseline_run_20261230_140404_701645.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140404_701645/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140526_048086",
+      "csv": "data/baseline/csv/baseline_run_20261230_140526_048086.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140526_048086/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261230_140704_829381",
+      "csv": "data/baseline/csv/baseline_run_20261230_140704_829381.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261230_140704_829381/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121203_017372",
+      "csv": "data/baseline/csv/baseline_run_20261231_121203_017372.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121203_017372/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121437_907764",
+      "csv": "data/baseline/csv/baseline_run_20261231_121437_907764.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121437_907764/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121534_387209",
+      "csv": "data/baseline/csv/baseline_run_20261231_121534_387209.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121534_387209/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121705_219939",
+      "csv": "data/baseline/csv/baseline_run_20261231_121705_219939.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121705_219939/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_122029_986130",
+      "csv": "data/baseline/csv/baseline_run_20261231_122029_986130.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_122029_986130/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121227_814812",
+      "csv": "data/baseline/csv/baseline_run_20261231_121227_814812.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121227_814812/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121500_348542",
+      "csv": "data/baseline/csv/baseline_run_20261231_121500_348542.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121500_348542/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121557_680905",
+      "csv": "data/baseline/csv/baseline_run_20261231_121557_680905.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121557_680905/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121642_103365",
+      "csv": "data/baseline/csv/baseline_run_20261231_121642_103365.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121642_103365/metadata.json"
+    },
+    {
+      "run_id": "baseline_run_20261231_121729_995837",
+      "csv": "data/baseline/csv/baseline_run_20261231_121729_995837.csv",
+      "metadata": "data/baseline/metadata/baseline_run_20261231_121729_995837/metadata.json"
+    }
+  ]
+}

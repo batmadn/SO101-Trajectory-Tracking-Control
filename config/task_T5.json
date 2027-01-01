@@ -1,0 +1,32 @@
+{
+  "task_id": "two_joint_fixed_25_0_to_30_3_v2_T5",
+  "joints": [
+    "shoulder_pan.pos",
+    "wrist_roll.pos"
+  ],
+  "start": [
+    25.0,
+    0.0
+  ],
+  "goal": [
+    30.0,
+    3.0
+  ],
+  "duration": 5.0,
+  "period": 0.05,
+  "hold": 2.0,
+  "reset_duration": 3.0,
+  "reset_hold": 1.5,
+  "start_tolerance": 0.7,
+  "other_joint_tolerance": 1.0,
+  "gripper_tolerance": 2.0,
+  "command_min": [
+    13.0,
+    -3.0
+  ],
+  "command_max": [
+    33.0,
+    5.0
+  ],
+  "max_compensation": 1.5
+}

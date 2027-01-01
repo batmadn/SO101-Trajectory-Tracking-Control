@@ -1,0 +1,99 @@
+{
+  "run_id": "baseline_run_20261230_163631_025372",
+  "date": "2026-12-30T16:36:31.025372+08:00",
+  "control": "baseline",
+  "Kp": 0,
+  "Ki": 0,
+  "Kd": 0,
+  "task_id": "five_joint_new_pose_v2",
+  "initial": {
+    "shoulder_pan.pos": 10.065934065934066,
+    "shoulder_lift.pos": 12.307692307692308,
+    "elbow_flex.pos": 39.16483516483517,
+    "wrist_flex.pos": 3.208791208791209,
+    "wrist_roll.pos": 10.32967032967033,
+    "gripper.pos": 2.2684310018903595
+  },
+  "nominal_start": {
+    "shoulder_pan.pos": 10.07,
+    "shoulder_lift.pos": 12.31,
+    "elbow_flex.pos": 39.16,
+    "wrist_flex.pos": 3.21,
+    "wrist_roll.pos": 10.33
+  },
+  "target": {
+    "shoulder_pan.pos": 13.07,
+    "shoulder_lift.pos": 9.31,
+    "elbow_flex.pos": 36.16,
+    "wrist_flex.pos": 6.21,
+    "wrist_roll.pos": 7.33
+  },
+  "reference_pose": {
+    "gripper.pos": 2.2684310018903595
+  },
+  "duration": 3.0,
+  "period": 0.05,
+  "hold": 2.0,
+  "task_config": {
+    "task_id": "five_joint_new_pose_v2",
+    "joints": [
+      "shoulder_pan.pos",
+      "shoulder_lift.pos",
+      "elbow_flex.pos",
+      "wrist_flex.pos",
+      "wrist_roll.pos"
+    ],
+    "start": [
+      10.07,
+      12.31,
+      39.16,
+      3.21,
+      10.33
+    ],
+    "goal": [
+      13.07,
+      9.31,
+      36.16,
+      6.21,
+      7.33
+    ],
+    "duration": 3.0,
+    "period": 0.05,
+    "hold": 2.0,
+    "reset_duration": 3.0,
+    "reset_hold": 1.5,
+    "start_tolerance": 0.7,
+    "other_joint_tolerance": 1.0,
+    "gripper_tolerance": 2.0,
+    "command_min": [
+      8.07,
+      7.3100000000000005,
+      34.16,
+      1.21,
+      5.33
+    ],
+    "command_max": [
+      15.07,
+      14.31,
+      41.16,
+      8.21,
+      12.33
+    ],
+    "max_compensation": 1.5
+  },
+  "joints": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_roll.pos"
+  ],
+  "conditions": "new_pose_A",
+  "notes": "",
+  "unit": "degree",
+  "protocol": "quintic_fixed_read_before_send_v2",
+  "robot_id": "so101_follower_v2",
+  "status": "completed",
+  "expected_rows": 505,
+  "actual_rows": 505
+}

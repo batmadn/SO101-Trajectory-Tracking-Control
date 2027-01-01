@@ -1,0 +1,16 @@
+{
+  "dataset_dir": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/dataset/pid_residual_20270101_214515_586391",
+  "source_checkpoint": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_B_20261231_122636_329422/best_model.pth",
+  "source_sha256": "616c41b319a7a45cd9ff080c3482d7981f935e6b561dbb08ed93a6980b1cb550",
+  "dataset_manifest_sha256": "8e059cdd18243a8f101c466a075834a391f3ba6255f9922d738c491ac2cafda4",
+  "epochs": 300,
+  "lr": 0.0005,
+  "batch_size": 32,
+  "seed": 42,
+  "standardization": "reuse original baseline Model B scaler",
+  "selection": "earliest lowest validation MSE, including epoch zero",
+  "methods": [
+    "finetuned",
+    "scratch"
+  ]
+}

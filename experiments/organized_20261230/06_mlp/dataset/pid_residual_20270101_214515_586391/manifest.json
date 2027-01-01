@@ -1,0 +1,175 @@
+{
+  "purpose": "PID residual error; held-out 4 s evaluation at fixed pose and endpoints",
+  "task_ids": {
+    "3.0": "two_joint_fixed_25_0_to_30_3_v2",
+    "4.0": "two_joint_fixed_25_0_to_30_3_v2_T4",
+    "5.0": "two_joint_fixed_25_0_to_30_3_v2_T5"
+  },
+  "development_durations_s": [
+    3,
+    5
+  ],
+  "held_out_duration_s": [
+    4
+  ],
+  "split_policy": "sort whole runs by run_id; 3s/5s first 4 train, last 1 val; all 4s test",
+  "conditions": "empty_load_pose_A",
+  "joints": [
+    "shoulder_pan.pos",
+    "wrist_roll.pos"
+  ],
+  "sample_period_s": 0.05,
+  "label": "error(k+1) = target(k+1) - actual(k+1)",
+  "features_A": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next"
+  ],
+  "features_B": [
+    "pan_target_next",
+    "pan_velocity_next",
+    "pan_acceleration_next",
+    "pan_actual_now",
+    "pan_error_now",
+    "roll_target_next",
+    "roll_velocity_next",
+    "roll_acceleration_next",
+    "roll_actual_now",
+    "roll_error_now"
+  ],
+  "labels": [
+    "pan_error_next",
+    "roll_error_next"
+  ],
+  "standardization": "not applied; finetune.py reuses original Model B input standardization",
+  "control": "pid",
+  "pid_gains": [
+    0.8,
+    0.1,
+    0.05
+  ],
+  "note_filter": "pid_residual_mlp",
+  "splits": {
+    "train": {
+      "runs": [
+        "pid_run_20270101_140650_348234",
+        "pid_run_20270101_140918_016592",
+        "pid_run_20270101_141020_033832",
+        "pid_run_20270101_141125_307268",
+        "pid_run_20270101_140735_056434",
+        "pid_run_20270101_140957_062694",
+        "pid_run_20270101_141102_921383",
+        "pid_run_20270101_141215_875964"
+      ],
+      "samples": 640,
+      "durations_s": [
+        3.0,
+        5.0
+      ]
+    },
+    "val": {
+      "runs": [
+        "pid_run_20270101_141243_581961",
+        "pid_run_20270101_141302_857219"
+      ],
+      "samples": 160,
+      "durations_s": [
+        3.0,
+        5.0
+      ]
+    },
+    "test": {
+      "runs": [
+        "pid_run_20270101_140521_169213",
+        "pid_run_20270101_140714_124678",
+        "pid_run_20270101_140936_703559",
+        "pid_run_20270101_141039_329286",
+        "pid_run_20270101_141155_888613"
+      ],
+      "samples": 400,
+      "durations_s": [
+        4.0
+      ]
+    }
+  },
+  "sources": [
+    {
+      "run_id": "pid_run_20270101_140650_348234",
+      "csv": "data/pid/csv/pid_run_20270101_140650_348234.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140650_348234/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140918_016592",
+      "csv": "data/pid/csv/pid_run_20270101_140918_016592.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140918_016592/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141020_033832",
+      "csv": "data/pid/csv/pid_run_20270101_141020_033832.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141020_033832/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141125_307268",
+      "csv": "data/pid/csv/pid_run_20270101_141125_307268.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141125_307268/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141243_581961",
+      "csv": "data/pid/csv/pid_run_20270101_141243_581961.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141243_581961/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140521_169213",
+      "csv": "data/pid/csv/pid_run_20270101_140521_169213.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140521_169213/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140714_124678",
+      "csv": "data/pid/csv/pid_run_20270101_140714_124678.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140714_124678/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140936_703559",
+      "csv": "data/pid/csv/pid_run_20270101_140936_703559.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140936_703559/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141039_329286",
+      "csv": "data/pid/csv/pid_run_20270101_141039_329286.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141039_329286/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141155_888613",
+      "csv": "data/pid/csv/pid_run_20270101_141155_888613.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141155_888613/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140735_056434",
+      "csv": "data/pid/csv/pid_run_20270101_140735_056434.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140735_056434/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_140957_062694",
+      "csv": "data/pid/csv/pid_run_20270101_140957_062694.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_140957_062694/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141102_921383",
+      "csv": "data/pid/csv/pid_run_20270101_141102_921383.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141102_921383/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141215_875964",
+      "csv": "data/pid/csv/pid_run_20270101_141215_875964.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141215_875964/metadata.json"
+    },
+    {
+      "run_id": "pid_run_20270101_141302_857219",
+      "csv": "data/pid/csv/pid_run_20270101_141302_857219.csv",
+      "metadata": "data/pid/metadata/pid_run_20270101_141302_857219/metadata.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+    "task_id": "five_joint_new_pose_v2",
+    "joints": [
+        "shoulder_pan.pos",
+        "shoulder_lift.pos",
+        "elbow_flex.pos",
+        "wrist_flex.pos",
+        "wrist_roll.pos"
+    ],
+    "start": [
+        10.07,
+        12.31,
+        39.16,
+        3.21,
+        10.33
+    ],
+    "goal": [
+        13.07,
+        9.31,
+        36.16,
+        6.21,
+        7.33
+    ],
+    "duration": 3.0,
+    "period": 0.05,
+    "hold": 2.0,
+    "reset_duration": 3.0,
+    "reset_hold": 1.5,
+    "start_tolerance": 0.7,
+    "other_joint_tolerance": 1.0,
+    "gripper_tolerance": 2.0,
+    "command_min": [
+        8.07,
+        7.3100000000000005,
+        34.16,
+        1.21,
+        5.33
+    ],
+    "command_max": [
+        15.07,
+        14.31,
+        41.16,
+        8.21,
+        12.33
+    ],
+    "max_compensation": 1.5
+}

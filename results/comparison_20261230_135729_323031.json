@@ -1,0 +1,734 @@
+[
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "shoulder_pan.pos",
+    "control": "baseline",
+    "Kp": 0,
+    "Ki": 0,
+    "Kd": 0,
+    "n": 1,
+    "runs": [
+      "baseline_run_20261230_135556_967922"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.6039452350927732,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.6106069666335451,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.8627051960385259,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.5934065934065949,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": 0.5934065934065949,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.5934065934065949,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": 0.5934065934065949,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.0,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.05000067023000156,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.05031952100034687,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.001520057999732316,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": null
+  },
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "shoulder_pan.pos",
+    "control": "pd",
+    "Kp": 0.5,
+    "Ki": 0,
+    "Kd": 0.02,
+    "n": 1,
+    "runs": [
+      "pd_run_20261230_135651_340503"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.3344269854614085,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.35988535222633117,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.5886241758241724,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.1538461538461533,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": 0.1538461538461533,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.1538461538461533,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": 0.1538461538461533,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.2972300284985059,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.04999805133999871,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.05024738000065554,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.0015071900004839378,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": 41.06104713962167
+  },
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "shoulder_pan.pos",
+    "control": "pid",
+    "Kp": 0.8,
+    "Ki": 0.1,
+    "Kd": 0.05,
+    "n": 1,
+    "runs": [
+      "pid_run_20261230_135715_361086"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.13260822649572512,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.16834949168300506,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.41867702609890145,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.0659340659340657,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": 0.0659340659340657,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.1098901098901095,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": -0.1098901098901095,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.6823034808921755,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.05000142601999869,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.050299687999540765,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.0015809349995833388,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": 72.4291564160879
+  },
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "wrist_roll.pos",
+    "control": "baseline",
+    "Kp": 0,
+    "Ki": 0,
+    "Kd": 0,
+    "n": 1,
+    "runs": [
+      "baseline_run_20261230_135556_967922"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.4530636920941835,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.4930252045255226,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.856303701923077,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.4945054945054945,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": 0.4945054945054945,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.4945054945054945,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": 0.4945054945054945,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.0,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.05000067023000156,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.05031952100034687,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.001520057999732316,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": null
+  },
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "wrist_roll.pos",
+    "control": "pd",
+    "Kp": 0.5,
+    "Ki": 0,
+    "Kd": 0.02,
+    "n": 1,
+    "runs": [
+      "pd_run_20261230_135651_340503"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.3195850053293697,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.34720198461959384,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.5769230769230769,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.1428571428571428,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": 0.1428571428571428,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.1428571428571428,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": 0.1428571428571428,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.29033515003561255,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.04999805133999871,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.05024738000065554,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.0015071900004839378,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": 29.577234301087316
+  },
+  {
+    "match": {
+      "conditions": "empty_load_pose_A",
+      "duration": 3.0,
+      "hold": 2.0,
+      "joints": [
+        "shoulder_pan.pos",
+        "wrist_roll.pos"
+      ],
+      "nominal_start": {
+        "shoulder_pan.pos": 25.0,
+        "wrist_roll.pos": 0.0
+      },
+      "period": 0.05,
+      "protocol": "quintic_fixed_read_before_send_v2",
+      "reference_pose": {
+        "elbow_flex.pos": 89.36263736263736,
+        "gripper.pos": 2.4574669187145557,
+        "shoulder_lift.pos": -97.23076923076923,
+        "wrist_flex.pos": 75.38461538461539
+      },
+      "robot_id": "so101_follower_v2",
+      "target": {
+        "shoulder_pan.pos": 30.0,
+        "wrist_roll.pos": 3.0
+      },
+      "task_config": {
+        "command_max": [
+          33.0,
+          5.0
+        ],
+        "command_min": [
+          13.0,
+          -3.0
+        ],
+        "duration": 3.0,
+        "goal": [
+          30.0,
+          3.0
+        ],
+        "gripper_tolerance": 2.0,
+        "hold": 2.0,
+        "joints": [
+          "shoulder_pan.pos",
+          "wrist_roll.pos"
+        ],
+        "max_compensation": 1.5,
+        "other_joint_tolerance": 1.0,
+        "period": 0.05,
+        "reset_duration": 3.0,
+        "reset_hold": 1.5,
+        "start": [
+          25.0,
+          0.0
+        ],
+        "start_tolerance": 0.7,
+        "task_id": "two_joint_fixed_25_0_to_30_3_v2"
+      },
+      "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+      "unit": "degree"
+    },
+    "joint": "wrist_roll.pos",
+    "control": "pid",
+    "Kp": 0.8,
+    "Ki": 0.1,
+    "Kd": 0.05,
+    "n": 1,
+    "runs": [
+      "pid_run_20261230_135715_361086"
+    ],
+    "metrics": {
+      "MAE": {
+        "mean": 0.12438401236513977,
+        "std": null
+      },
+      "RMSE": {
+        "mean": 0.1653077699818183,
+        "std": null
+      },
+      "max_absolute_error": {
+        "mean": 0.3956043956043956,
+        "std": null
+      },
+      "final_error": {
+        "mean": 0.03296703296703285,
+        "std": null
+      },
+      "final_signed_error": {
+        "mean": -0.03296703296703285,
+        "std": null
+      },
+      "hold_window_MAE": {
+        "mean": 0.03296703296703285,
+        "std": null
+      },
+      "hold_window_signed_error": {
+        "mean": -0.03296703296703285,
+        "std": null
+      },
+      "hold_window_actual_range": {
+        "mean": 0.0,
+        "std": null
+      },
+      "max_abs_compensation": {
+        "mean": 0.6445167215481289,
+        "std": null
+      },
+      "mean_dt": {
+        "mean": 0.05000142601999869,
+        "std": null
+      },
+      "max_dt": {
+        "mean": 0.050299687999540765,
+        "std": null
+      },
+      "max_abs_timing_error": {
+        "mean": 0.0015809349995833388,
+        "std": null
+      }
+    },
+    "rmse_improvement_percent": 66.47072635142312
+  }
+]

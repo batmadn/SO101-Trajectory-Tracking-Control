@@ -1,0 +1,6 @@
+{
+  "split": "test",
+  "dataset": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/dataset/multi_duration_20261231_122346_656499",
+  "model_a": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_A_20261231_122542_247407/best_model.pth",
+  "model_b": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_B_20261231_122636_329422/best_model.pth"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "run_id": "single_joint_step_tracking_20261225_201004",
+    "category": "01_single_joint",
+    "formal": false,
+    "task_id": "",
+    "control": "unknown",
+    "joint": "single_unspecified",
+    "scope": "recorded",
+    "samples": 60,
+    "MAE": 0.9201465201465187,
+    "RMSE": 2.0931340135768695,
+    "max_absolute_error": 10.0,
+    "mean_dt": 0.05131126744070848,
+    "max_dt": 0.051532158999179956,
+    "first_actual": 24.21978021978022,
+    "first_target": 34.21978021978022,
+    "last_target": 34.21978021978022,
+    "actual_delta": 9.582417582417584,
+    "target_delta": 0.0,
+    "final_absolute_error": 0.4175824175824161,
+    "final_signed_error": 0.4175824175824161
+  }
+]

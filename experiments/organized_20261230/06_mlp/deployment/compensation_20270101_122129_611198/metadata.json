@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "mode": "mlp_compensation",
+  "alpha": 0.75,
+  "compensation_cap_deg": 0.3,
+  "ramp_s": 0.5,
+  "pilot_error_stop_deg": 1.5,
+  "model": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/training/multi_duration_20261231_122346_656499_model_B_20261231_122636_329422/best_model.pth",
+  "task": {
+    "task_id": "two_joint_fixed_25_0_to_30_3_v2_T4",
+    "joints": [
+      "shoulder_pan.pos",
+      "wrist_roll.pos"
+    ],
+    "start": [
+      25.0,
+      0.0
+    ],
+    "goal": [
+      30.0,
+      3.0
+    ],
+    "duration": 4.0,
+    "period": 0.05,
+    "hold": 2.0,
+    "reset_duration": 3.0,
+    "reset_hold": 1.5,
+    "start_tolerance": 0.7,
+    "other_joint_tolerance": 1.0,
+    "gripper_tolerance": 2.0,
+    "command_min": [
+      13.0,
+      -3.0
+    ],
+    "command_max": [
+      33.0,
+      5.0
+    ],
+    "max_compensation": 1.5
+  },
+  "conditions": "empty_load_pose_A",
+  "reference_pose": {
+    "shoulder_lift.pos": -97.23076923076923,
+    "elbow_flex.pos": 89.36263736263736,
+    "wrist_flex.pos": 75.38461538461539,
+    "gripper.pos": 2.4574669187145557
+  },
+  "initial": {
+    "shoulder_pan.pos": 25.274725274725274,
+    "shoulder_lift.pos": -96.87912087912088,
+    "elbow_flex.pos": 89.0989010989011,
+    "wrist_flex.pos": 75.03296703296704,
+    "wrist_roll.pos": 0.3956043956043956,
+    "gripper.pos": 2.2054190296156273
+  },
+  "baseline_shadow": "/home/nuke/robot_arm_project/experiments/organized_20261230/06_mlp/deployment/shadow_20270101_115835_385102",
+  "protocol": "quintic_fixed_read_predict_send_v1",
+  "expected_rows": 242,
+  "actual_rows": 242
+}

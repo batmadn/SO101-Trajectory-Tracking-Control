@@ -1,0 +1,30 @@
+{
+  "shoulder_pan.pos": {
+    "MAE": 0.12379115006876254,
+    "RMSE": 0.1570049842802976,
+    "max_absolute_error": 0.45054945054944895,
+    "final_error": 0.10989010989010595,
+    "final_signed_error": -0.10989010989010595,
+    "hold_window_MAE": 0.10989010989010595,
+    "hold_window_signed_error": -0.10989010989010595,
+    "hold_window_actual_range": 0.0,
+    "max_abs_compensation": 0.6988629652126404,
+    "mean_dt": 0.050000967242859976,
+    "max_dt": 0.05022538299817825,
+    "max_abs_timing_error": 0.0016750340000726283
+  },
+  "wrist_roll.pos": {
+    "MAE": 0.09851201414548998,
+    "RMSE": 0.13322609313466593,
+    "max_absolute_error": 0.3956043956043956,
+    "final_error": 0.03296703296703285,
+    "final_signed_error": -0.03296703296703285,
+    "hold_window_MAE": 0.03296703296703285,
+    "hold_window_signed_error": -0.03296703296703285,
+    "hold_window_actual_range": 0.0,
+    "max_abs_compensation": 0.6552702750350549,
+    "mean_dt": 0.050000967242859976,
+    "max_dt": 0.05022538299817825,
+    "max_abs_timing_error": 0.0016750340000726283
+  }
+}

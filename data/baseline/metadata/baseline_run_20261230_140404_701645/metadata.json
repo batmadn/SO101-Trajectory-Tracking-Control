@@ -1,0 +1,78 @@
+{
+  "run_id": "baseline_run_20261230_140404_701645",
+  "date": "2026-12-30T14:04:04.701645+08:00",
+  "control": "baseline",
+  "Kp": 0,
+  "Ki": 0,
+  "Kd": 0,
+  "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+  "initial": {
+    "shoulder_pan.pos": 25.186813186813186,
+    "shoulder_lift.pos": -97.23076923076923,
+    "elbow_flex.pos": 89.36263736263736,
+    "wrist_flex.pos": 75.38461538461539,
+    "wrist_roll.pos": 0.3956043956043956,
+    "gripper.pos": 2.4574669187145557
+  },
+  "nominal_start": {
+    "shoulder_pan.pos": 25.0,
+    "wrist_roll.pos": 0.0
+  },
+  "target": {
+    "shoulder_pan.pos": 30.0,
+    "wrist_roll.pos": 3.0
+  },
+  "reference_pose": {
+    "shoulder_lift.pos": -97.23076923076923,
+    "elbow_flex.pos": 89.36263736263736,
+    "wrist_flex.pos": 75.38461538461539,
+    "gripper.pos": 2.4574669187145557
+  },
+  "duration": 3.0,
+  "period": 0.05,
+  "hold": 2.0,
+  "task_config": {
+    "task_id": "two_joint_fixed_25_0_to_30_3_v2",
+    "joints": [
+      "shoulder_pan.pos",
+      "wrist_roll.pos"
+    ],
+    "start": [
+      25.0,
+      0.0
+    ],
+    "goal": [
+      30.0,
+      3.0
+    ],
+    "duration": 3.0,
+    "period": 0.05,
+    "hold": 2.0,
+    "reset_duration": 3.0,
+    "reset_hold": 1.5,
+    "start_tolerance": 0.7,
+    "other_joint_tolerance": 1.0,
+    "gripper_tolerance": 2.0,
+    "command_min": [
+      13.0,
+      -3.0
+    ],
+    "command_max": [
+      33.0,
+      5.0
+    ],
+    "max_compensation": 1.5
+  },
+  "joints": [
+    "shoulder_pan.pos",
+    "wrist_roll.pos"
+  ],
+  "conditions": "empty_load_pose_A",
+  "notes": "",
+  "unit": "degree",
+  "protocol": "quintic_fixed_read_before_send_v2",
+  "robot_id": "so101_follower_v2",
+  "status": "completed",
+  "expected_rows": 202,
+  "actual_rows": 202
+}

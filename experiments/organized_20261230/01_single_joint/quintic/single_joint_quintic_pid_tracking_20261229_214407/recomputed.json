@@ -1,0 +1,25 @@
+[
+  {
+    "run_id": "single_joint_quintic_pid_tracking_20261229_214407",
+    "category": "01_single_joint",
+    "formal": false,
+    "task_id": "",
+    "control": "unknown (pid_tracking)",
+    "joint": "single_unspecified",
+    "scope": "recorded",
+    "samples": 61,
+    "MAE": 0.11123179982585756,
+    "RMSE": 0.14669333124600287,
+    "max_absolute_error": 0.35760582561728427,
+    "mean_dt": 0.05011321965002935,
+    "max_dt": 0.050626050999198924,
+    "first_actual": 26.153846153846153,
+    "first_target": 26.153846153846153,
+    "last_target": 31.153846153846146,
+    "actual_delta": 5.010989010989011,
+    "target_delta": 4.999999999999993,
+    "max_abs_compensation": 0.7321774350283262,
+    "final_absolute_error": 0.010989010989018055,
+    "final_signed_error": -0.010989010989018055
+  }
+]
